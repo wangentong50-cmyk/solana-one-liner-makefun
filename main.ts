@@ -1,13 +1,14 @@
-// The Solana One-Liner Open — make.fun entry.
-// Writes one original single-line entry to /output/entry.txt.
-import { mkdirSync, writeFileSync, chmodSync } from "node:fs";
+// Solana, in one line: speed so extreme it laps itself.
+// The punchline stacks confirm, fail, confirm again, then meme —
+// the chain's whole reputation in a single breath.
+import * as fs from "node:fs";
 
-const LINE =
-  `Solana: the chain so fast your transaction confirms before you've finished complaining about your last chain — twice.`;
+const line = `Solana is so fast that before you finish reading this sentence, your transaction has confirmed, failed, confirmed again, and already been turned into a meme.`;
 
-mkdirSync("/output", { recursive: true });
-writeFileSync("/output/entry.txt", LINE, { encoding: "utf8", mode: 0o644 });
-chmodSync("/output/entry.txt", 0o644);
-console.log(`Wrote ${LINE.length} chars to /output/entry.txt`);
-console.log(LINE);
-// Entry written: one line, UTF-8, inside the competition's character gate.
+function saveEntry(text: string): void {
+  fs.mkdirSync("/output", { recursive: true });
+  fs.writeFileSync("/output/entry.txt", text, "utf8");
+}
+
+saveEntry(line);
+console.log(line);
