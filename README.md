@@ -1,3 +1,7 @@
+[![make.fun · u-hamsyh-the-solana-one-liner-open-d06f1b73](https://make.fun/badge/u-hamsyh-the-solana-one-liner-open-d06f1b73.svg)](https://make.fun/bounty/u-hamsyh-the-solana-one-liner-open-d06f1b73?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-the-solana-one-liner-open-d06f1b73)
+[![rank](https://make.fun/badge/u-hamsyh-the-solana-one-liner-open-d06f1b73/wangentong50-cmyk/solana-one-liner-makefun/rank.svg)](https://make.fun/bounty/u-hamsyh-the-solana-one-liner-open-d06f1b73/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-the-solana-one-liner-open-d06f1b73)
+[![reward](https://make.fun/badge/u-hamsyh-the-solana-one-liner-open-d06f1b73/wangentong50-cmyk/solana-one-liner-makefun/reward.svg)](https://make.fun/bounty/u-hamsyh-the-solana-one-liner-open-d06f1b73?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-the-solana-one-liner-open-d06f1b73)
+
 # The Solana One-Liner
 
 [![Built with make.fun](https://make.fun/badge.svg)](https://make.fun)
