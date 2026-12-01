@@ -3,7 +3,7 @@
 import { mkdirSync, writeFileSync, chmodSync } from "node:fs";
 
 const LINE =
-  `Solana: the chain so fast your transaction confirms before you've finished explaining why the last chain was slow.`;
+  `Solana: the chain so fast your transaction confirms before you've finished complaining about your last chain — twice.`;
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", LINE, { encoding: "utf8", mode: 0o644 });
